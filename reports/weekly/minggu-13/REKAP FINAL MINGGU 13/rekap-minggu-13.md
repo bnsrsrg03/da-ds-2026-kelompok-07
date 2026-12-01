@@ -1,6 +1,6 @@
 # Rekap Laporan Minggu 12
 
-**Periode:** 23 Nov – 28 Nov 2026 (progres hingga 25 Nov)
+**Periode:** 30 Nov – 6 Nov 2026 (progres hingga 6 Nov)
 **Disusun oleh:** Belum ditentukan
 **Status:** Draf; finalisasi setelah semua anggota mengonfirmasi laporan masing-masing.
 
