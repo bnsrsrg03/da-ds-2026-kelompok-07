@@ -81,7 +81,19 @@ Kolom: Kecamatan, Sumber Air, Pengelolaan Air (Dimasak), Cuci Tangan
 - Kecamatan mana yang memiliki proporsi responden tidak memasak air paling tinggi?
 - Kecamatan mana yang memiliki proporsi responden tidak mencuci tangan paling tinggi?
   
-**Analisis 21** Analisis kombinasi faktor sanitasi dengan status diare
+**Analisis 21 Analisis kombinasi faktor sanitasi dengan status diare** 
 Kolom: Sumber Air, Pengelolaan Air (Dimasak), Cuci Tangan, Status Diare
 - Bagaimana proporsi diare pada kombinasi kondisi sanitasi yang berbeda?
 - Apakah kelompok dengan sumber air tertentu, tidak memasak air, dan tidak mencuci tangan memiliki pola proporsi diare yang berbeda?
+
+**Analisis 29. Distribusi responden berdasarkan bulan pengukuran**
+Kolom: Bulan pengukuran terakhir, Kecamatan
+- Bulan mana yang memiliki jumlah responden terbanyak?
+- Apakah pengumpulan data pada setiap kecamatan tersebar merata sepanjang tahun?
+
+**Analisis 30 Perbandingan distribusi diare antarwilayah dan bulan**
+Kolom:  Kecamatan, Bulan pengukuran terakhir, Status Diare
+- Apakah proporsi diare di setiap kecamatan berbeda berdasarkan bulan pengukuran?
+- Apakah terdapat kecamatan dengan pola perubahan yang berbeda?
+
+  
