@@ -22,6 +22,38 @@ Kolom: Kecamatan, Status Diare
 - Kecamatan mana yang memiliki proporsi diare tertinggi?
 - Apakah persebaran kasus diare merata di seluruh kecamatan?
 
+**Analisis 5 Hubungan jenis makanan dengan frekuensi BAB**
+Kolom:Jenis makanan dalam 24 jam terakhir, Frekuensi BAB 24 jam
+- Apakah frekuensi BAB berbeda berdasarkan jenis makanan yang dikonsumsi?
+- Jenis makanan apa yang memiliki rata-rata frekuensi BAB tertinggi?
+- Apakah pola tersebut berbeda berdasarkan umur?
+
+**Analisis 6 Hubungan jenis makanan dengan status diare**
+Kolom:Jenis makanan dalam 24 jam terakhir, Status Diare
+- Apakah proporsi diare berbeda berdasarkan jenis makanan?
+- Kategori makanan mana yang memiliki proporsi diare tertinggi?
+
+**Analisis 7 Hubungan frekuensi makan dengan frekuensi BAB**
+Kolom:Frekuensi makan dalam 24 jam terakhir, Frekuensi BAB 24 jam
+- Apakah semakin sering balita makan, semakin tinggi frekuensi BAB?
+- Apakah ada pola tertentu antara frekuensi makan dan frekuensi BAB?
+  
+**Analisis 8 Hubungan frekuensi makan dengan status diare**
+Kolom: Frekuensi makan dalam 24 jam terakhir, Status Diare
+- Apakah balita dengan frekuensi makan berbeda memiliki proporsi diare yang berbeda?
+- Apakah kelompok frekuensi makan tertentu lebih banyak ditemukan pada balita diare?
+  
+**Analisis 9 Hubungan pemberian ASI dengan jenis makanan**
+Kolom:Mendapat ASI, Jenis makanan dalam 24 jam terakhir, Umur (bulan)
+- Bagaimana jenis makanan yang dikonsumsi berdasarkan status pemberian ASI?
+- Apakah pola konsumsi makanan berbeda berdasarkan kelompok umur?
+- Apakah kelompok yang mendapat ASI juga mengonsumsi MPASI?
+
+**Analisis 10 Hubungan pemberian ASI dengan status diare**
+Kolom:Mendapat ASI, Umur (bulan), Status Diare
+- Apakah proporsi diare berbeda antara balita yang mendapat ASI dan tidak?
+- Apakah perbedaannya tetap terlihat ketika dibandingkan berdasarkan kelompok umur?
+
 **Analisis 16 Hubungan sumber air dengan status diare**
 Kolom: Sumber Air, Status Diare
 - Sumber air apa yang paling banyak digunakan?
