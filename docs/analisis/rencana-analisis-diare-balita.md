@@ -54,6 +54,36 @@ Kolom:Mendapat ASI, Umur (bulan), Status Diare
 - Apakah proporsi diare berbeda antara balita yang mendapat ASI dan tidak?
 - Apakah perbedaannya tetap terlihat ketika dibandingkan berdasarkan kelompok umur?
 
+**11. Hubungan umur dengan berat badan**
+
+Kolom: Umur (bulan), BB (kg)
+- Bagaimana perubahan berat badan seiring bertambahnya umur?
+- Pada kelompok umur mana variasi berat badan paling besar?
+
+**12. Hubungan umur dengan tinggi badan**
+
+Kolom: Umur (bulan), Panjang/Tinggi Badan (cm)
+- Bagaimana perubahan tinggi badan berdasarkan umur?
+- Apakah terdapat nilai tinggi badan yang tidak sesuai dengan pola umum pertumbuhan?
+
+**13. Hubungan berat badan dengan tinggi badan**
+
+Kolom: BB (kg), Panjang/Tinggi Badan (cm), Umur (bulan)
+- Apakah balita dengan berat badan lebih tinggi cenderung memiliki tinggi badan lebih tinggi?
+- Apakah pola tersebut berbeda antar kelompok umur?
+
+**14. Hubungan pertumbuhan dengan status diare**
+
+Kolom: BB (kg), Panjang/Tinggi Badan (cm), Umur (bulan), Status Diare
+- Apakah distribusi berat badan berbeda antara balita diare dan tidak diare?
+- Apakah terdapat perbedaan distribusi tinggi badan pada kedua kelompok?
+- Apakah pola tersebut berbeda berdasarkan kelompok umur?
+
+**15. Hubungan HB ibu dengan status diare**
+Kolom: HB Ibu (g/dL), Status Diare
+- Apakah distribusi kadar HB ibu berbeda antara kelompok balita diare dan tidak diare?
+- Apakah terdapat pola tertentu antara kadar HB ibu dan status kesehatan balita?
+
 **Analisis 16 Hubungan sumber air dengan status diare**
 Kolom: Sumber Air, Status Diare
 - Sumber air apa yang paling banyak digunakan?
@@ -85,6 +115,12 @@ Kolom: Kecamatan, Sumber Air, Pengelolaan Air (Dimasak), Cuci Tangan
 Kolom: Sumber Air, Pengelolaan Air (Dimasak), Cuci Tangan, Status Diare
 - Bagaimana proporsi diare pada kombinasi kondisi sanitasi yang berbeda?
 - Apakah kelompok dengan sumber air tertentu, tidak memasak air, dan tidak mencuci tangan memiliki pola proporsi diare yang berbeda?
+
+**25. Hubungan frekuensi BAB dengan status diare**
+
+Kolom: Frekuensi BAB 24 jam, Status Diare
+- Apakah rata-rata frekuensi BAB berbeda antara kelompok diare dan tidak diare?
+- Bagaimana distribusi frekuensi BAB pada kedua kelompok?
 
 **Analisis 29. Distribusi responden berdasarkan bulan pengukuran**
 Kolom: Bulan pengukuran terakhir, Kecamatan
