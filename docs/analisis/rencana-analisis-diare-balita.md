@@ -116,11 +116,40 @@ Kolom: Sumber Air, Pengelolaan Air (Dimasak), Cuci Tangan, Status Diare
 - Bagaimana proporsi diare pada kombinasi kondisi sanitasi yang berbeda?
 - Apakah kelompok dengan sumber air tertentu, tidak memasak air, dan tidak mencuci tangan memiliki pola proporsi diare yang berbeda?
 
-**25. Hubungan frekuensi BAB dengan status diare**
+**Analisis 22 Hubungan imunisasi Rotavirus dengan status diare**
+Kolom: Imunisasi Rotavirus, Status Diare
+- Apakah proporsi diare berbeda antara balita yang sudah dan belum mendapat imunisasi?
+- Bagaimana distribusi status diare berdasarkan status imunisasi?
 
+**Analisis 23 Hubungan imunisasi dengan umur**
+Kolom: Imunisasi Rotavirus, Umur (bulan)
+- Kelompok umur mana yang memiliki jumlah balita belum mendapat imunisasi paling banyak?
+- Apakah status imunisasi berbeda berdasarkan kelompok umur?
+
+**Analisis 24 Hubungan imunisasi dengan kecamatan**
+Kolom: Imunisasi Rotavirus, Kecamatan
+- Kecamatan mana yang memiliki proporsi balita belum mendapat imunisasi paling tinggi?
+- Apakah distribusi imunisasi berbeda antarwilayah?
+
+**Analisis 25 Hubungan frekuensi BAB dengan status diare**
 Kolom: Frekuensi BAB 24 jam, Status Diare
 - Apakah rata-rata frekuensi BAB berbeda antara kelompok diare dan tidak diare?
 - Bagaimana distribusi frekuensi BAB pada kedua kelompok?
+
+**Analisis 26 Hubungan bentuk feses dengan status diare**
+Kolom:Bentuk feses, Status Diare
+- Bagaimana distribusi bentuk feses pada setiap status diare?
+- Apakah bentuk feses cair selalu ditemukan pada balita dengan status diare?
+
+**Analisis 27 Hubungan bentuk feses dengan frekuensi BAB**
+Kolom: Bentuk feses, Frekuensi BAB 24 jam
+- Apakah frekuensi BAB berbeda berdasarkan bentuk feses?
+- Bentuk feses mana yang memiliki rata-rata frekuensi BAB tertinggi?
+
+**Analisi 28 Hubungan jenis makanan dengan karakteristik BAB**
+Kolom:Jenis makanan dalam 24 jam terakhir, Frekuensi BAB 24 jam, Bentuk feses
+- Apakah jenis makanan memiliki pola distribusi frekuensi BAB yang berbeda?
+- Apakah distribusi bentuk feses berbeda berdasarkan jenis makanan?
 
 **Analisis 29. Distribusi responden berdasarkan bulan pengukuran**
 Kolom: Bulan pengukuran terakhir, Kecamatan
