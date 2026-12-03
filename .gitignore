@@ -11,3 +11,12 @@ __pycache__/
 etl/reports/laporan_kualitas.json
 etl/reports/laporan_kualitas.csv
 
+# Generated Data Warehouse
+data/warehouse.db
+data/warehouse.db-journal
+data/warehouse.db-wal
+data/warehouse.db-shm
+
+# Python cache
+__pycache__/
+*.py[cod]
