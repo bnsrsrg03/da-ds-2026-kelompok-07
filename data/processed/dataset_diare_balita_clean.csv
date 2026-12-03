@@ -1,0 +1,444 @@
+﻿id_anak,umur_bulan,jenis_kelamin,kecamatan,kabupaten,berat_badan_kg,tinggi_badan_cm,hb_ibu_g_dl,mendapat_asi,jenis_makanan,frekuensi_makan_24_jam,sumber_air,pengelolaan_air_dimasak,cuci_tangan,imunisasi_rotavirus,frekuensi_bab_24_jam,bentuk_feses,status_diare,bulan_pengukuran,tahun_pengukuran,jumlah_kolom_terisi,persentase_kelengkapan
+BAL001,7.0,Laki-laki,Tampahan,Toba,6.1,51.1,11.2,Ya,ASI + MPASI,4.0,Sumber air lainnya,Ya,Ya,Ya,3.0,Lembek,Tidak Diare,Juli,,19,100.0
+BAL002,43.0,Laki-laki,Sigumpar,Toba,13.1,72.2,13.4,Tidak,Susu formula + MPASI,3.0,Sumur,Ya,Tidak,Ya,7.0,Cair,Diare,April,,19,100.0
+BAL003,48.0,Perempuan,Balige,Toba,11.3,70.4,10.0,Tidak,Nasi/bubur + lauk,3.0,Sumur,Ya,Ya,Ya,2.0,Padat/Normal,Tidak Diare,Februari,,19,100.0
+BAL004,6.0,Perempuan,Silaen,Toba,2.7,51.8,10.9,Tidak,Nasi/bubur + lauk,3.0,Sumur,Ya,Ya,Ya,2.0,Padat/Normal,Tidak Diare,Oktober,,19,100.0
+BAL005,4.0,Laki-laki,Porsea,Toba,4.1,54.1,11.9,Ya,ASI,3.0,Sumur,Tidak,Ya,Tidak,2.0,Padat/Normal,Tidak Diare,Februari,,19,100.0
+BAL006,34.0,Perempuan,Balige,Toba,8.7,70.2,11.2,Tidak,Nasi/bubur + lauk,3.0,Sumur,Tidak,Ya,Ya,3.0,Padat/Normal,Tidak Diare,November,,19,100.0
+BAL007,44.0,Perempuan,Laguboti,Toba,12.1,72.7,11.1,Tidak,Nasi/bubur + lauk,3.0,Sumur,Ya,Ya,Ya,2.0,Padat/Normal,Tidak Diare,Desember,,19,100.0
+BAL008,30.0,Perempuan,Lumban Julu,Toba,10.2,64.5,9.9,Tidak,Nasi/bubur + lauk,3.0,Sumur,Ya,Ya,Tidak,3.0,Padat/Normal,Tidak Diare,Mei,,19,100.0
+BAL009,49.0,Perempuan,Sigumpar,Toba,14.8,71.7,10.8,Tidak,Susu formula + MPASI,3.0,PDAM,Ya,Ya,Tidak,3.0,Cair,Diare,Juni,,19,100.0
+BAL010,8.0,Laki-laki,Lumban Julu,Toba,3.3,55.3,10.2,Tidak,Nasi/bubur + lauk,4.0,Air kemasan,Ya,Ya,Ya,3.0,Padat/Normal,Tidak Diare,Desember,,19,100.0
+BAL011,30.0,Laki-laki,Sigumpar,Toba,6.3,65.6,14.3,Tidak,Nasi/bubur + lauk,5.0,Sumur,Ya,Ya,Ya,5.0,Cair,Diare,Mei,,19,100.0
+BAL012,38.0,Perempuan,Porsea,Toba,10.9,71.6,10.9,Tidak,Susu formula + MPASI,3.0,Sumber air lainnya,Tidak,Ya,Ya,6.0,Cair,Diare,September,,19,100.0
+BAL013,52.0,Laki-laki,Porsea,Toba,10.7,68.0,12.8,Tidak,Nasi/bubur + lauk,3.0,Air kemasan,Ya,Ya,Ya,2.0,Padat/Normal,Tidak Diare,Mei,,19,100.0
+BAL014,16.0,Laki-laki,Tampahan,Toba,5.2,52.8,13.9,Tidak,Susu formula + MPASI,4.0,Sumur,Ya,Tidak,Ya,2.0,Lembek,Tidak Diare,Desember,,19,100.0
+BAL015,47.0,Laki-laki,Lumban Julu,Toba,11.5,68.7,11.4,Tidak,Susu formula + MPASI,5.0,Sumur,Ya,Ya,Ya,7.0,Cair,Diare,September,,19,100.0
+BAL016,41.0,Perempuan,Sigumpar,Toba,8.6,73.1,13.2,Ya,ASI + MPASI,3.0,Sumber air lainnya,Ya,Ya,Ya,5.0,Cair,Diare,September,,19,100.0
+BAL017,18.0,Perempuan,Sigumpar,Toba,9.4,53.5,10.6,Ya,ASI + MPASI,4.0,Sumur,Ya,Tidak,Ya,2.0,Padat/Normal,Tidak Diare,Agustus,,19,100.0
+BAL018,23.0,Laki-laki,Balige,Toba,9.3,60.4,12.1,Ya,ASI + MPASI,3.0,Sumur,Ya,Ya,Ya,2.0,Padat/Normal,Tidak Diare,Januari,,19,100.0
+BAL019,1.0,Perempuan,Balige,Toba,5.0,52.7,12.6,Ya,ASI,4.0,PDAM,Ya,Ya,Tidak,2.0,Padat/Normal,Tidak Diare,Januari,,19,100.0
+BAL020,59.0,Perempuan,Tampahan,Toba,15.1,77.3,13.0,Tidak,Nasi/bubur + lauk,4.0,Sumur,Ya,Ya,Ya,1.0,Lembek,Tidak Diare,Juli,,19,100.0
+BAL021,49.0,Perempuan,Balige,Toba,13.7,71.9,13.8,Tidak,Nasi/bubur + lauk,3.0,Air kemasan,Ya,Ya,Tidak,7.0,Cair,Diare,Desember,,19,100.0
+BAL022,56.0,Perempuan,Porsea,Toba,14.0,74.1,11.5,Tidak,Susu formula + MPASI,3.0,Sumur,Ya,Ya,Tidak,4.0,Cair,Diare,Oktober,,19,100.0
+BAL023,29.0,Perempuan,Laguboti,Toba,10.5,65.7,12.8,Tidak,Susu formula + MPASI,3.0,Sumur,Ya,Ya,Ya,3.0,Padat/Normal,Tidak Diare,September,,19,100.0
+BAL024,24.0,Perempuan,Tampahan,Toba,7.5,59.1,9.7,Tidak,Nasi/bubur + lauk,4.0,Sumur,Ya,Ya,Ya,1.0,Lembek,Tidak Diare,Mei,,19,100.0
+BAL025,20.0,Perempuan,Laguboti,Toba,8.3,65.1,12.4,Tidak,Nasi/bubur + lauk,3.0,PDAM,Ya,Ya,Ya,3.0,Lembek,Tidak Diare,Juni,,19,100.0
+BAL026,13.0,Perempuan,Sigumpar,Toba,5.0,58.4,11.6,Ya,ASI + MPASI,3.0,Sumur,Tidak,Ya,Ya,2.0,Padat/Normal,Tidak Diare,April,,19,100.0
+BAL028,1.0,Perempuan,Lumban Julu,Toba,3.7,45.0,11.4,Ya,ASI,3.0,Sumber air lainnya,Ya,Ya,Tidak,2.0,Lembek,Tidak Diare,April,,19,100.0
+BAL029,36.0,Laki-laki,Lumban Julu,Toba,10.5,65.2,10.6,Tidak,Susu formula + MPASI,3.0,Sumber air lainnya,Ya,Tidak,Ya,2.0,Padat/Normal,Tidak Diare,Juni,,19,100.0
+BAL030,58.0,Laki-laki,Balige,Toba,13.2,78.6,11.1,Ya,ASI + MPASI,4.0,Sumur,Ya,Tidak,Ya,2.0,Lembek,Tidak Diare,Desember,,19,100.0
+BAL032,12.0,Laki-laki,Porsea,Toba,5.5,58.2,10.9,Tidak,Susu formula + MPASI,4.0,Sumur,Tidak,Tidak,Ya,3.0,Padat/Normal,Tidak Diare,Juni,,19,100.0
+BAL033,45.0,Perempuan,Laguboti,Toba,14.6,74.1,11.8,Ya,ASI + MPASI,4.0,Air kemasan,Ya,Ya,Ya,3.0,Padat/Normal,Tidak Diare,Maret,,19,100.0
+BAL034,42.0,Perempuan,Tampahan,Toba,10.6,69.0,13.5,Tidak,Nasi/bubur + lauk,4.0,Air kemasan,Ya,Tidak,Ya,2.0,Padat/Normal,Tidak Diare,Maret,,19,100.0
+BAL036,27.0,Perempuan,Lumban Julu,Toba,10.0,66.4,11.4,Tidak,Nasi/bubur + lauk,3.0,Sumur,Ya,Ya,Ya,1.0,Padat/Normal,Tidak Diare,Mei,,19,100.0
+BAL037,54.0,Laki-laki,Balige,Toba,14.6,76.6,12.3,Tidak,Nasi/bubur + lauk,3.0,Sumur,Tidak,Ya,Ya,1.0,Lembek,Tidak Diare,Juli,,19,100.0
+BAL039,43.0,Laki-laki,Balige,Toba,12.3,73.5,12.8,Tidak,Susu formula + MPASI,4.0,Air kemasan,Ya,Ya,Ya,2.0,Padat/Normal,Tidak Diare,Januari,,19,100.0
+BAL040,49.0,Laki-laki,Silaen,Toba,13.1,70.9,14.0,Tidak,Nasi/bubur + lauk,3.0,Sumur,Ya,Ya,Tidak,3.0,Padat/Normal,Tidak Diare,Juli,,19,100.0
+BAL041,11.0,Perempuan,Porsea,Toba,4.2,50.7,11.8,Tidak,Nasi/bubur + lauk,4.0,Sumber air lainnya,Tidak,Ya,Ya,2.0,Padat/Normal,Tidak Diare,Juli,,19,100.0
+BAL042,19.0,Laki-laki,Sigumpar,Toba,8.2,61.6,11.8,Tidak,Nasi/bubur + lauk,3.0,Sumur,Ya,Tidak,Ya,2.0,Padat/Normal,Tidak Diare,November,,19,100.0
+BAL043,7.0,Laki-laki,Balige,Toba,5.1,53.5,13.6,Tidak,Nasi/bubur + lauk,3.0,Sumur,Ya,Ya,Ya,1.0,Lembek,Tidak Diare,April,,19,100.0
+BAL044,33.0,Laki-laki,Balige,Toba,12.2,70.4,12.1,Tidak,Nasi/bubur + lauk,4.0,Sumur,Ya,Ya,Tidak,3.0,Cair,Diare,Juni,,19,100.0
+BAL046,49.0,Perempuan,Balige,Toba,14.2,76.0,11.1,Tidak,Susu formula + MPASI,3.0,PDAM,Ya,Ya,Ya,3.0,Padat/Normal,Tidak Diare,Agustus,,19,100.0
+BAL047,16.0,Perempuan,Tampahan,Toba,5.8,55.4,13.8,Ya,ASI + MPASI,3.0,Air kemasan,Ya,Ya,Ya,3.0,Lembek,Tidak Diare,November,,19,100.0
+BAL048,38.0,Laki-laki,Sigumpar,Toba,10.5,68.1,12.4,Tidak,Susu formula + MPASI,3.0,Sumur,Ya,Ya,Ya,4.0,Cair,Diare,Maret,,19,100.0
+BAL049,45.0,Perempuan,Sigumpar,Toba,12.2,73.3,13.4,Tidak,Nasi/bubur + lauk,3.0,Air kemasan,Ya,Ya,Ya,2.0,Lembek,Tidak Diare,Oktober,,19,100.0
+BAL050,56.0,Laki-laki,Laguboti,Toba,13.7,77.9,10.0,Tidak,Nasi/bubur + lauk,4.0,PDAM,Tidak,Ya,Ya,2.0,Padat/Normal,Tidak Diare,April,,19,100.0
+BAL051,50.0,Laki-laki,Silaen,Toba,13.8,70.7,11.7,Tidak,Nasi/bubur + lauk,4.0,Air kemasan,Ya,Tidak,Ya,3.0,Cair,Diare,Agustus,,19,100.0
+BAL052,5.0,Laki-laki,Tampahan,Toba,3.2,46.6,11.1,Ya,ASI,3.0,Sumur,Tidak,Ya,Ya,5.0,Cair,Diare,September,,19,100.0
+BAL053,10.0,Perempuan,Balige,Toba,3.6,53.3,13.1,Tidak,Susu formula + MPASI,5.0,Air kemasan,Ya,Ya,Tidak,2.0,Lembek,Tidak Diare,Januari,,19,100.0
+BAL054,11.0,Perempuan,Lumban Julu,Toba,4.1,58.4,11.2,Ya,ASI + MPASI,4.0,Sumber air lainnya,Ya,Ya,Ya,2.0,Padat/Normal,Tidak Diare,April,,19,100.0
+BAL056,20.0,Laki-laki,Sigumpar,Toba,7.9,58.2,11.6,Ya,ASI + MPASI,3.0,Air kemasan,Tidak,Ya,Ya,3.0,Padat/Normal,Tidak Diare,Desember,,19,100.0
+BAL057,29.0,Perempuan,Laguboti,Toba,9.6,63.8,10.5,Tidak,Nasi/bubur + lauk,3.0,Sumur,Tidak,Ya,Ya,4.0,Cair,Diare,Januari,,19,100.0
+BAL058,3.0,Laki-laki,Tampahan,Toba,4.9,48.8,11.3,Ya,ASI,3.0,Sumur,Tidak,Ya,Tidak,2.0,Padat/Normal,Tidak Diare,Juli,,19,100.0
+BAL059,50.0,Laki-laki,Tampahan,Toba,13.4,73.7,10.1,Tidak,Susu formula + MPASI,3.0,PDAM,Ya,Ya,Ya,3.0,Padat/Normal,Tidak Diare,Juli,,19,100.0
+BAL060,29.0,Perempuan,Laguboti,Toba,9.5,62.9,12.2,Tidak,Nasi/bubur + lauk,4.0,Air kemasan,Tidak,Tidak,Ya,6.0,Cair,Diare,Agustus,,19,100.0
+BAL061,52.0,Perempuan,Tampahan,Toba,14.5,71.7,11.7,Tidak,Nasi/bubur + lauk,3.0,Sumur,Ya,Ya,Tidak,3.0,Cair,Diare,Oktober,,19,100.0
+BAL062,1.0,Laki-laki,Laguboti,Toba,6.3,57.7,10.8,Ya,ASI,4.0,Sumur,Ya,Ya,Tidak,3.0,Lembek,Tidak Diare,September,,19,100.0
+BAL063,26.0,Perempuan,Porsea,Toba,8.3,63.4,11.5,Tidak,Nasi/bubur + lauk,3.0,PDAM,Ya,Ya,Tidak,2.0,Padat/Normal,Tidak Diare,Oktober,,19,100.0
+BAL064,28.0,Laki-laki,Balige,Toba,10.3,66.4,9.3,Ya,ASI + MPASI,5.0,PDAM,Ya,Ya,Tidak,2.0,Padat/Normal,Tidak Diare,Juni,,19,100.0
+BAL065,45.0,Perempuan,Porsea,Toba,12.9,67.0,10.2,Tidak,Nasi/bubur + lauk,4.0,Air kemasan,Ya,Tidak,Ya,4.0,Padat/Normal,Tidak Diare,Februari,,19,100.0
+BAL066,10.0,Laki-laki,Porsea,Toba,4.6,59.7,11.1,Ya,ASI + MPASI,4.0,Sumur,Ya,Ya,Ya,2.0,Lembek,Tidak Diare,Desember,,19,100.0
+BAL067,29.0,Perempuan,Laguboti,Toba,10.5,63.1,11.4,Tidak,Susu formula + MPASI,4.0,Sumber air lainnya,Ya,Tidak,Ya,7.0,Cair,Diare,September,,19,100.0
+BAL068,20.0,Perempuan,Lumban Julu,Toba,9.8,60.7,10.5,Ya,ASI + MPASI,3.0,Sumur,Ya,Tidak,Ya,5.0,Cair,Diare,April,,19,100.0
+BAL070,36.0,Laki-laki,Porsea,Toba,10.8,70.2,9.2,Tidak,Nasi/bubur + lauk,5.0,Sumur,Ya,Ya,Ya,4.0,Padat/Normal,Tidak Diare,September,,19,100.0
+BAL071,7.0,Perempuan,Lumban Julu,Toba,2.3,55.4,11.3,Ya,ASI,3.0,Air kemasan,Ya,Ya,Ya,2.0,Padat/Normal,Tidak Diare,Maret,,19,100.0
+BAL072,27.0,Laki-laki,Sigumpar,Toba,9.7,60.2,9.8,Ya,ASI + MPASI,4.0,Sumber air lainnya,Ya,Tidak,Ya,4.0,Cair,Diare,November,,19,100.0
+BAL073,15.0,Perempuan,Lumban Julu,Toba,5.8,63.4,8.7,Ya,ASI + MPASI,3.0,PDAM,Ya,Ya,Ya,3.0,Padat/Normal,Tidak Diare,Juni,,19,100.0
+BAL074,40.0,Laki-laki,Laguboti,Toba,10.9,71.5,11.2,Ya,ASI + MPASI,3.0,Air kemasan,Ya,Tidak,Ya,1.0,Padat/Normal,Tidak Diare,Juni,,19,100.0
+BAL075,3.0,Laki-laki,Balige,Toba,2.5,51.4,12.2,Ya,ASI,5.0,Air kemasan,Ya,Ya,Ya,1.0,Padat/Normal,Tidak Diare,Februari,,19,100.0
+BAL076,1.0,Laki-laki,Silaen,Toba,4.5,51.1,11.4,Ya,ASI,3.0,Sumber air lainnya,Tidak,Ya,Ya,4.0,Cair,Diare,Januari,,19,100.0
+BAL077,11.0,Laki-laki,Silaen,Toba,3.6,58.7,13.6,Ya,ASI,3.0,Sumur,Ya,Tidak,Ya,2.0,Padat/Normal,Tidak Diare,Oktober,,19,100.0
+BAL078,47.0,Laki-laki,Porsea,Toba,13.2,76.6,12.1,Tidak,Nasi/bubur + lauk,3.0,Sumur,Ya,Ya,Ya,1.0,Padat/Normal,Tidak Diare,November,,19,100.0
+BAL079,26.0,Perempuan,Sigumpar,Toba,6.1,64.7,10.8,Tidak,Nasi/bubur + lauk,3.0,Sumur,Ya,Tidak,Tidak,3.0,Padat/Normal,Tidak Diare,Mei,,19,100.0
+BAL080,42.0,Laki-laki,Sigumpar,Toba,13.2,67.5,14.0,Tidak,Susu formula + MPASI,3.0,Sumber air lainnya,Tidak,Ya,Ya,8.0,Cair,Diare,Februari,,19,100.0
+BAL081,26.0,Perempuan,Silaen,Toba,8.9,57.4,11.5,Tidak,Susu formula + MPASI,3.0,PDAM,Ya,Ya,Ya,2.0,Padat/Normal,Tidak Diare,Maret,,19,100.0
+BAL082,20.0,Perempuan,Balige,Toba,8.0,61.8,12.3,Tidak,Nasi/bubur + lauk,4.0,PDAM,Ya,Ya,Tidak,2.0,Padat/Normal,Tidak Diare,Oktober,,19,100.0
+BAL083,48.0,Perempuan,Lumban Julu,Toba,12.4,72.2,12.0,Tidak,Nasi/bubur + lauk,4.0,Air kemasan,Ya,Ya,Ya,3.0,Padat/Normal,Tidak Diare,Januari,,19,100.0
+BAL084,53.0,Perempuan,Porsea,Toba,13.2,77.3,13.1,Tidak,Susu formula + MPASI,3.0,PDAM,Ya,Ya,Ya,3.0,Padat/Normal,Tidak Diare,Agustus,,19,100.0
+BAL085,29.0,Laki-laki,Sigumpar,Toba,7.7,59.4,10.4,Tidak,Susu formula + MPASI,4.0,Air kemasan,Ya,Ya,Ya,3.0,Padat/Normal,Tidak Diare,April,,19,100.0
+BAL086,55.0,Perempuan,Silaen,Toba,11.2,76.3,11.6,Ya,ASI + MPASI,3.0,Air kemasan,Ya,Ya,Ya,2.0,Padat/Normal,Tidak Diare,November,,19,100.0
+BAL087,0.0,Perempuan,Balige,Toba,3.6,51.7,12.1,Ya,ASI,3.0,Sumur,Ya,Tidak,Tidak,2.0,Padat/Normal,Tidak Diare,Mei,,19,100.0
+BAL088,56.0,Perempuan,Balige,Toba,14.7,74.1,10.1,Ya,ASI + MPASI,5.0,Sumur,Ya,Tidak,Tidak,3.0,Cair,Diare,November,,19,100.0
+BAL090,24.0,Perempuan,Laguboti,Toba,7.5,64.8,11.1,Tidak,Susu formula + MPASI,3.0,Air kemasan,Ya,Ya,Ya,2.0,Lembek,Tidak Diare,Agustus,,19,100.0
+BAL091,19.0,Laki-laki,Balige,Toba,7.5,63.1,13.4,Ya,ASI + MPASI,4.0,Air kemasan,Ya,Ya,Ya,2.0,Padat/Normal,Tidak Diare,November,,19,100.0
+BAL092,57.0,Laki-laki,Silaen,Toba,17.3,77.3,14.0,Tidak,Nasi/bubur + lauk,3.0,Air kemasan,Ya,Ya,Ya,5.0,Cair,Diare,Desember,,19,100.0
+BAL093,29.0,Laki-laki,Silaen,Toba,9.3,62.1,10.6,Ya,ASI,3.0,Sumber air lainnya,Ya,Tidak,Ya,2.0,Padat/Normal,Tidak Diare,Februari,,19,100.0
+BAL094,50.0,Laki-laki,Laguboti,Toba,13.3,76.2,10.6,Tidak,Nasi/bubur + lauk,4.0,Sumur,Tidak,Tidak,Ya,2.0,Padat/Normal,Tidak Diare,Oktober,,19,100.0
+BAL095,33.0,Laki-laki,Silaen,Toba,9.2,60.1,12.3,Tidak,Susu formula + MPASI,3.0,Sumber air lainnya,Ya,Tidak,Ya,3.0,Padat/Normal,Tidak Diare,Agustus,,19,100.0
+BAL096,11.0,Laki-laki,Laguboti,Toba,5.2,46.5,12.0,Tidak,Nasi/bubur + lauk,4.0,PDAM,Ya,Ya,Ya,2.0,Padat/Normal,Tidak Diare,Maret,,19,100.0
+BAL098,39.0,Laki-laki,Silaen,Toba,11.3,71.0,11.1,Ya,ASI + MPASI,4.0,Sumur,Tidak,Tidak,Ya,3.0,Cair,Diare,Desember,,19,100.0
+BAL099,53.0,Laki-laki,Tampahan,Toba,15.6,77.6,10.4,Tidak,Nasi/bubur + lauk,4.0,Sumber air lainnya,Ya,Ya,Ya,4.0,Cair,Diare,September,,19,100.0
+BAL100,36.0,Perempuan,Tampahan,Toba,9.5,66.4,10.6,Tidak,Susu formula + MPASI,3.0,PDAM,Ya,Ya,Ya,2.0,Lembek,Tidak Diare,November,,19,100.0
+BAL101,38.0,Laki-laki,Tampahan,Toba,12.5,65.0,10.7,Ya,ASI + MPASI,3.0,Sumur,Ya,Ya,Tidak,5.0,Cair,Diare,Oktober,,19,100.0
+BAL102,41.0,Perempuan,Balige,Toba,12.0,75.1,13.2,Tidak,Nasi/bubur + lauk,3.0,Sumur,Ya,Ya,Ya,1.0,Lembek,Tidak Diare,Oktober,,19,100.0
+BAL103,31.0,Laki-laki,Balige,Toba,9.4,66.9,11.0,Tidak,Nasi/bubur + lauk,4.0,Sumur,Ya,Ya,Ya,2.0,Padat/Normal,Tidak Diare,November,,19,100.0
+BAL104,38.0,Laki-laki,Porsea,Toba,9.6,71.0,12.9,Tidak,Susu formula + MPASI,3.0,PDAM,Ya,Ya,Tidak,3.0,Padat/Normal,Tidak Diare,Januari,,19,100.0
+BAL105,33.0,Laki-laki,Tampahan,Toba,10.3,65.4,12.0,Tidak,Nasi/bubur + lauk,3.0,Sumur,Ya,Ya,Ya,3.0,Padat/Normal,Tidak Diare,Januari,,19,100.0
+BAL106,7.0,Laki-laki,Porsea,Toba,3.7,55.4,12.0,Tidak,Susu formula + MPASI,3.0,Sumur,Ya,Ya,Ya,1.0,Padat/Normal,Tidak Diare,Agustus,,19,100.0
+BAL109,21.0,Laki-laki,Laguboti,Toba,8.4,62.9,11.3,Ya,ASI + MPASI,3.0,Air kemasan,Ya,Ya,Tidak,1.0,Lembek,Tidak Diare,Agustus,,19,100.0
+BAL110,53.0,Laki-laki,Silaen,Toba,15.1,77.6,10.8,Tidak,Nasi/bubur + lauk,4.0,PDAM,Tidak,Ya,Ya,1.0,Padat/Normal,Tidak Diare,Juni,,19,100.0
+BAL111,22.0,Perempuan,Tampahan,Toba,7.8,58.0,12.5,Ya,ASI + MPASI,4.0,PDAM,Ya,Ya,Ya,6.0,Cair,Diare,Oktober,,19,100.0
+BAL115,56.0,Perempuan,Laguboti,Toba,14.6,76.9,12.7,Tidak,Nasi/bubur + lauk,3.0,Sumur,Ya,Ya,Ya,6.0,Cair,Diare,Oktober,,19,100.0
+BAL116,42.0,Perempuan,Sigumpar,Toba,9.3,70.4,10.4,Tidak,Nasi/bubur + lauk,3.0,Sumur,Ya,Ya,Ya,1.0,Padat/Normal,Tidak Diare,Juli,,19,100.0
+BAL117,51.0,Laki-laki,Balige,Toba,12.8,77.3,10.8,Tidak,Nasi/bubur + lauk,4.0,Sumber air lainnya,Tidak,Ya,Ya,4.0,Cair,Diare,Juni,,19,100.0
+BAL119,23.0,Laki-laki,Lumban Julu,Toba,7.8,66.6,14.0,Tidak,Nasi/bubur + lauk,4.0,Sumur,Tidak,Ya,Ya,1.0,Padat/Normal,Tidak Diare,Agustus,,19,100.0
+BAL120,56.0,Laki-laki,Lumban Julu,Toba,15.0,72.7,12.3,Tidak,Nasi/bubur + lauk,3.0,Sumber air lainnya,Ya,Ya,Ya,2.0,Lembek,Tidak Diare,Januari,,19,100.0
+BAL121,50.0,Laki-laki,Tampahan,Toba,12.3,83.8,13.4,Tidak,Nasi/bubur + lauk,4.0,Air kemasan,Ya,Tidak,Tidak,1.0,Padat/Normal,Tidak Diare,Agustus,,19,100.0
+BAL122,50.0,Laki-laki,Silaen,Toba,12.1,73.2,12.3,Ya,ASI + MPASI,4.0,PDAM,Ya,Ya,Ya,2.0,Padat/Normal,Tidak Diare,Juni,,19,100.0
+BAL123,41.0,Laki-laki,Porsea,Toba,11.3,72.4,12.5,Ya,ASI + MPASI,4.0,Air kemasan,Tidak,Ya,Tidak,2.0,Padat/Normal,Tidak Diare,April,,19,100.0
+BAL124,50.0,Laki-laki,Laguboti,Toba,13.7,65.8,12.5,Tidak,Nasi/bubur + lauk,3.0,Sumber air lainnya,Ya,Ya,Ya,1.0,Padat/Normal,Tidak Diare,Mei,,19,100.0
+BAL125,21.0,Perempuan,Balige,Toba,6.6,60.5,10.2,Tidak,Susu formula + MPASI,3.0,Sumur,Ya,Ya,Ya,3.0,Padat/Normal,Tidak Diare,Februari,,19,100.0
+BAL126,21.0,Laki-laki,Balige,Toba,8.6,60.4,10.7,Tidak,Nasi/bubur + lauk,4.0,PDAM,Ya,Ya,Ya,2.0,Padat/Normal,Tidak Diare,Agustus,,19,100.0
+BAL127,0.0,Laki-laki,Tampahan,Toba,3.0,53.5,12.8,Ya,ASI,3.0,Sumur,Ya,Ya,Ya,3.0,Padat/Normal,Tidak Diare,Mei,,19,100.0
+BAL129,46.0,Perempuan,Porsea,Toba,11.7,66.3,11.1,Ya,ASI + MPASI,3.0,Sumber air lainnya,Ya,Ya,Ya,2.0,Padat/Normal,Tidak Diare,September,,19,100.0
+BAL130,25.0,Perempuan,Balige,Toba,7.7,63.4,11.2,Tidak,Susu formula + MPASI,3.0,PDAM,Ya,Ya,Tidak,2.0,Padat/Normal,Tidak Diare,Juni,,19,100.0
+BAL131,15.0,Perempuan,Porsea,Toba,5.8,61.2,11.7,Tidak,Nasi/bubur + lauk,3.0,Air kemasan,Ya,Tidak,Tidak,4.0,Cair,Diare,Juni,,19,100.0
+BAL132,24.0,Perempuan,Silaen,Toba,8.6,63.4,11.1,Tidak,Nasi/bubur + lauk,3.0,Sumber air lainnya,Ya,Ya,Ya,2.0,Padat/Normal,Tidak Diare,September,,19,100.0
+BAL133,2.0,Laki-laki,Silaen,Toba,4.9,45.0,12.8,Ya,ASI,4.0,PDAM,Ya,Ya,Ya,4.0,Padat/Normal,Tidak Diare,November,,19,100.0
+BAL134,41.0,Perempuan,Tampahan,Toba,9.4,67.0,11.4,Tidak,Susu formula + MPASI,5.0,Air kemasan,Ya,Ya,Ya,3.0,Padat/Normal,Tidak Diare,Mei,,19,100.0
+BAL135,19.0,Laki-laki,Porsea,Toba,5.4,56.6,12.2,Tidak,Susu formula + MPASI,4.0,Sumber air lainnya,Ya,Ya,Ya,8.0,Cair,Diare,Juli,,19,100.0
+BAL136,24.0,Laki-laki,Porsea,Toba,6.7,62.4,11.5,Tidak,Nasi/bubur + lauk,3.0,Sumur,Tidak,Ya,Ya,3.0,Padat/Normal,Tidak Diare,Mei,,19,100.0
+BAL138,37.0,Laki-laki,Balige,Toba,9.7,70.3,10.0,Ya,ASI + MPASI,3.0,Air kemasan,Ya,Ya,Tidak,2.0,Lembek,Tidak Diare,Januari,,19,100.0
+B139,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Agustus,2023,6,31.58
+B140,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Agustus,2023,6,31.58
+B141,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,September,2023,6,31.58
+B142,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,September,2023,6,31.58
+B143,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,November,2023,6,31.58
+B144,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,November,2023,6,31.58
+B145,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,November,2023,6,31.58
+B146,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,November,2023,6,31.58
+B147,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Desember,2023,6,31.58
+B148,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Desember,2023,6,31.58
+B149,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Januari,2024,6,31.58
+B150,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Januari,2024,6,31.58
+B151,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Januari,2024,6,31.58
+B152,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Januari,2024,6,31.58
+B153,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Januari,2024,6,31.58
+B154,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Januari,2024,6,31.58
+B155,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Januari,2024,6,31.58
+B156,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Januari,2024,6,31.58
+B157,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Januari,2024,6,31.58
+B158,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Januari,2024,6,31.58
+B159,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Maret,2024,6,31.58
+B160,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Maret,2024,6,31.58
+B161,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Maret,2024,6,31.58
+B162,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,April,2024,6,31.58
+B163,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,April,2024,6,31.58
+B164,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,April,2024,6,31.58
+B165,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Juni,2024,6,31.58
+B166,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Juni,2024,6,31.58
+B167,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Juni,2024,6,31.58
+B168,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Juni,2024,6,31.58
+B169,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Juni,2024,6,31.58
+B170,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Juni,2024,6,31.58
+B171,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2024,6,31.58
+B172,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2024,6,31.58
+B173,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2024,6,31.58
+B174,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2024,6,31.58
+B175,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2024,6,31.58
+B176,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2024,6,31.58
+B177,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2024,6,31.58
+B178,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2024,6,31.58
+B179,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2024,6,31.58
+B180,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2024,6,31.58
+B181,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2024,6,31.58
+B182,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Agustus,2024,6,31.58
+B183,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Agustus,2024,6,31.58
+B184,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Agustus,2024,6,31.58
+B185,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Agustus,2024,6,31.58
+B186,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Agustus,2024,6,31.58
+B187,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Agustus,2024,6,31.58
+B188,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Agustus,2024,6,31.58
+B189,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,Agustus,2024,6,31.58
+B190,,Laki-laki,Balige,Toba,,,,,,,,,,,,,Diare,Agustus,2024,6,31.58
+B191,,Perempuan,Balige,Toba,,,,,,,,,,,,,Diare,September,2024,6,31.58
+B192,,,Balige,Toba,,,,,,,,,,,,,Diare,Januari,2025,5,26.32
+B193,,,Balige,Toba,,,,,,,,,,,,,Diare,Januari,2025,5,26.32
+B194,,,Balige,Toba,,,,,,,,,,,,,Diare,Januari,2025,5,26.32
+B195,,,,,,,,,,,,,,,,,Diare,Januari,2025,3,15.79
+B196,,,,,,,,,,,,,,,,,Diare,Januari,2025,3,15.79
+B197,,,Porsea,Toba,,,,,,,,,,,,,Diare,Januari,2025,5,26.32
+B198,,,Balige,Toba,,,,,,,,,,,,,Diare,Januari,2025,5,26.32
+B199,,,Balige,Toba,,,,,,,,,,,,,Diare,Februari,2025,5,26.32
+B200,,,Balige,Toba,,,,,,,,,,,,,Diare,Februari,2025,5,26.32
+B201,,,Balige,Toba,,,,,,,,,,,,,Diare,Februari,2025,5,26.32
+B202,,,Balige,Toba,,,,,,,,,,,,,Diare,Februari,2025,5,26.32
+B203,,,Laguboti,Toba,,,,,,,,,,,,,Diare,Maret,2025,5,26.32
+B204,,Perempuan,,,,,,,,,,,,,,,Diare,Agustus,2026,4,21.05
+B205,,Laki-laki,,,,,,,,,,,,,,,Diare,Agustus,2026,4,21.05
+B206,,Perempuan,,,,,,,,,,,,,,,Diare,Oktober,2026,4,21.05
+B207,,Perempuan,,,,,,,,,,,,,,,Diare,Oktober,2026,4,21.05
+B208,,Perempuan,,,,,,,,,,,,,,,Diare,Oktober,2026,4,21.05
+B209,,Perempuan,,,,,,,,,,,,,,,Diare,Oktober,2026,4,21.05
+B210,,Perempuan,,,,,,,,,,,,,,,Diare,Oktober,2026,4,21.05
+B211,,Perempuan,,,,,,,,,,,,,,,Diare,November,2026,4,21.05
+B212,,Perempuan,,,,,,,,,,,,,,,Diare,November,2026,4,21.05
+B213,,Perempuan,,,,,,,,,,,,,,,Diare,November,2026,4,21.05
+B214,8.0,,Balige,Toba,,,,,,,,,,,,,Diare,November,2024,6,31.58
+B215,,,Balige,Toba,,,,,,,,,,,,,Diare,November,2024,5,26.32
+B216,,,Laguboti,Toba,,,,,,,,,,,,,Diare,November,2024,5,26.32
+B217,,,Nassau,Toba,,,,,,,,,,,,,Diare,Desember,2024,5,26.32
+B218,12.0,,Silaen,Toba,,,,,,,,,,,,,Diare,Desember,2024,6,31.58
+B219,4.0,,Bonatualunasi,Toba,,,,,,,,,,,,,Diare,Januari,2025,6,31.58
+B220,12.0,,Balige,Toba,,,,,,,,,,,,,Diare,Februari,2025,6,31.58
+B221,,,Laguboti,Toba,,,,,,,,,,,,,Diare,Februari,2025,5,26.32
+B222,,,Laguboti,Toba,,,,,,,,,,,,,Diare,Februari,2025,5,26.32
+B223,24.0,,Laguboti,Toba,,,,,,,,,,,,,Diare,Februari,2025,6,31.58
+B224,12.0,,Tampahan,Toba,,,,,,,,,,,,,Diare,Februari,2025,6,31.58
+B225,,,,,,,,,,,,,,,,,Diare,Maret,2025,3,15.79
+B226,24.0,,Balige,Toba,,,,,,,,,,,,,Diare,Mei,2025,6,31.58
+B227,48.0,,Balige,Toba,,,,,,,,,,,,,Diare,Mei,2025,6,31.58
+B228,12.0,,Narumonda,Toba,,,,,,,,,,,,,Diare,Mei,2025,6,31.58
+B229,48.0,,Tampahan,Toba,,,,,,,,,,,,,Diare,Mei,2025,6,31.58
+B230,60.0,,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2025,6,31.58
+B231,,,Balige,Toba,,,,,,,,,,,,,Diare,Agustus,2025,5,26.32
+B232,12.0,,Laguboti,Toba,,,,,,,,,,,,,Diare,Agustus,2025,6,31.58
+B233,12.0,,Balige,Toba,,,,,,,,,,,,,Diare,September,2025,6,31.58
+B234,,,Laguboti,Toba,,,,,,,,,,,,,Diare,Oktober,2025,5,26.32
+B235,,,,,,,,,,,,,,,,,Diare,Maret,2026,3,15.79
+B236,48.0,,Balige,Toba,,,,,,,,,,,,,Diare,April,2026,6,31.58
+B237,60.0,,Balige,Toba,,,,,,,,,,,,,Diare,Juni,2026,6,31.58
+B238,24.0,,,,,,,,,,,,,,,,Diare,Juni,2026,4,21.05
+B239,,,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2026,5,26.32
+B240,,,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2026,5,26.32
+B241,48.0,,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2026,6,31.58
+B242,,,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2026,5,26.32
+B243,,,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2026,5,26.32
+B244,48.0,,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2026,6,31.58
+B245,,,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2026,5,26.32
+B246,12.0,,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2026,6,31.58
+B247,24.0,,Balige,Toba,,,,,,,,,,,,,Diare,Juli,2026,6,31.58
+B248,12.0,,Balige,Toba,,,,,,,,,,,,,Diare,Agustus,2026,6,31.58
+B249,12.0,,Balige,Toba,,,,,,,,,,,,,Diare,Agustus,2026,6,31.58
+B250,24.0,,Balige,Toba,,,,,,,,,,,,,Diare,Agustus,2026,6,31.58
+B251,48.0,,Balige,Toba,,,,,,,,,,,,,Diare,Agustus,2026,6,31.58
+B252,,,Laguboti,Toba,,,,,,,,,,,,,Diare,Agustus,2026,5,26.32
+B253,,,Balige,Toba,,,,,,,,,,,,,Diare,September,2026,5,26.32
+B254,36.0,,Balige,Toba,,,,,,,,,,,,,Diare,Oktober,2026,6,31.58
+B255,36.0,,Balige,Toba,,,,,,,,,,,,,Diare,Januari,2022,6,31.58
+B256,36.0,,Laguboti,Toba,,,,,,,,,,,,,Diare,Februari,2022,6,31.58
+B257,3.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B258,3.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B259,7.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B260,10.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B261,6.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B262,16.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B263,18.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B264,18.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B265,15.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B266,24.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B267,23.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B268,23.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B269,25.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B270,27.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B271,39.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B272,45.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B273,52.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B274,60.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B275,2.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B276,1.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B277,5.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B278,5.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B279,3.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B280,5.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B281,6.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B282,6.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B283,4.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B284,5.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B285,2.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B286,2.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B287,4.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B288,6.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B289,8.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B290,6.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B291,3.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B292,6.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B293,6.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B294,6.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B295,2.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B296,6.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B297,9.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B298,9.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B299,3.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B300,8.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B301,8.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B302,2.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B303,7.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B304,11.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B305,9.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B306,11.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B307,8.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B308,2.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B309,7.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B310,9.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B311,9.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B312,4.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B313,6.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B314,6.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B315,6.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B316,5.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B317,8.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B318,8.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B319,11.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B320,7.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B321,6.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B322,2.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B323,5.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B324,8.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B325,2.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B326,8.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B327,7.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B328,7.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B329,14.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B330,12.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B331,11.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B332,10.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B333,12.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B334,11.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B335,13.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B336,11.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B337,4.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B338,8.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B339,5.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B340,4.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B341,12.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B342,6.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B343,12.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B344,7.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B345,12.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B346,13.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B347,14.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B348,7.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B349,11.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B350,16.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B351,10.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B352,10.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B353,16.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B354,12.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B355,14.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B356,11.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B357,14.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B358,12.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B359,16.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B360,18.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B361,10.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B362,10.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B363,9.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B364,17.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B365,18.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B366,15.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B367,18.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B368,11.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B369,12.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B370,15.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B371,15.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B372,17.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B373,17.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B374,17.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B375,21.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B376,21.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B377,17.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B378,15.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B379,16.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B380,20.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B381,21.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B382,17.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B383,17.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B384,24.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B385,24.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B386,21.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B387,16.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B388,19.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B389,19.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B390,25.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B391,23.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B392,19.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B393,18.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B394,17.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B395,17.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B396,16.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B397,16.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B398,19.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B399,19.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B400,17.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B401,18.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B402,16.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B403,25.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B404,23.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B405,22.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B406,25.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B407,26.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B408,23.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B409,26.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B410,26.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B411,26.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B412,22.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B413,26.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B414,29.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B415,30.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B416,25.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B417,23.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B418,31.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B419,25.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B420,30.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B421,32.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B422,32.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B423,33.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B424,37.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B425,35.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B426,26.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B427,34.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B428,35.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B429,31.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B430,31.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B431,31.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B432,28.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B433,36.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B434,29.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B435,30.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B436,37.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B437,36.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B438,36.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B439,41.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B440,39.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B441,36.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B442,43.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B443,38.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B444,37.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B445,43.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B446,40.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B447,46.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B448,46.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B449,46.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B450,42.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B451,49.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B452,49.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B453,49.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B454,45.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B455,46.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B456,45.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B457,53.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B458,57.0,Perempuan,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B459,60.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
+B460,58.0,Laki-laki,,Toba,,,,,,,,,,,,,Diare,,,5,26.32
