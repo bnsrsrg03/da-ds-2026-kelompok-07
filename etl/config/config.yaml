@@ -1,3 +1,41 @@
-input: data/raw/diare_balita_toba_raw.csv
-json_report: etl/reports/laporan_kualitas.json
-csv_report: etl/reports/laporan_kualitas.csv
+
+project:
+  name: "Analisis Risiko Diare Balita"
+  version: "1.0.0"
+
+source:
+  input: "data/raw/dataset_diare_balita.xlsx"
+  format: "excel"
+  sheet_name: "Data Balita"
+
+reports:
+  json: "etl/reports/laporan_kualitas.json"
+  csv: "etl/reports/laporan_kualitas.csv"
+
+output:
+  processed: "data/processed/dataset_diare_balita_clean.csv"
+
+warehouse:
+  database: "data/warehouse.db"
+
+validation:
+  required_columns:
+    - "ID Anak"
+    - "Umur (bulan)"
+    - "Jenis Kelamin"
+    - "Kecamatan"
+    - "Kabupaten"
+    - "BB (kg)"
+    - "Panjang/Tinggi Badan (cm)"
+    - "HB Ibu (g/dL)"
+    - "Mendapat ASI"
+    - "Jenis makanan dalam 24 jam terakhir"
+    - "Frekuensi makan dalam 24 jam terakhir"
+    - "Sumber Air"
+    - "Pengelolaan Air (Dimasak)"
+    - "Cuci tangan"
+    - "Bulan pengukuran terakhir"
+    - "Imunisasi Rotavirus"
+    - "Frekuensi BAB 24 jam"
+    - "Bentuk feses"
+    - "Status Diare"

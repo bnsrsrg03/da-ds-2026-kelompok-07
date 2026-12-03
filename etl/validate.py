@@ -1,501 +1,486 @@
+
 from __future__ import annotations
 
-import argparse
 import json
 import re
 import sys
 from datetime import datetime
 from pathlib import Path
-from typing import Any
 
 import pandas as pd
 import yaml
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_CONFIG = PROJECT_ROOT / "etl" / "config" / "config.yaml"
+CONFIG_PATH = PROJECT_ROOT / "etl" / "config" / "config.yaml"
+
+EXPECTED_COLUMNS = [
+    "ID Anak",
+    "Umur (bulan)",
+    "Jenis Kelamin",
+    "Kecamatan",
+    "Kabupaten",
+    "BB (kg)",
+    "Panjang/Tinggi Badan (cm)",
+    "HB Ibu (g/dL)",
+    "Mendapat ASI",
+    "Jenis makanan dalam 24 jam terakhir",
+    "Frekuensi makan dalam 24 jam terakhir",
+    "Sumber Air",
+    "Pengelolaan Air (Dimasak)",
+    "Cuci tangan",
+    "Bulan pengukuran terakhir",
+    "Imunisasi Rotavirus",
+    "Frekuensi BAB 24 jam",
+    "Bentuk feses",
+    "Status Diare",
+]
+
+NUMERIC_COLUMNS = [
+    "Umur (bulan)",
+    "BB (kg)",
+    "Panjang/Tinggi Badan (cm)",
+    "HB Ibu (g/dL)",
+    "Frekuensi makan dalam 24 jam terakhir",
+    "Frekuensi BAB 24 jam",
+]
+
+CATEGORY_DOMAINS = {
+    "Jenis Kelamin": {"Laki-laki", "Perempuan"},
+    "Mendapat ASI": {"Ya", "Tidak"},
+    "Pengelolaan Air (Dimasak)": {"Ya", "Tidak"},
+    "Cuci tangan": {"Ya", "Tidak"},
+    "Imunisasi Rotavirus": {"Ya", "Tidak"},
+    "Bentuk feses": {"Padat/Normal", "Cair", "Lembek"},
+    "Status Diare": {"Diare", "Tidak Diare"},
+}
+
+MONTHS = {
+    "januari", "februari", "maret", "april",
+    "mei", "juni", "juli", "agustus",
+    "september", "oktober", "november", "desember",
+}
 
 
-def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(
-        description="Buat laporan kualitas data untuk dataset diare balita."
-    )
-    parser.add_argument("--input", help="Path file data mentah")
-    parser.add_argument("--config", default=str(DEFAULT_CONFIG), help="Path file konfigurasi")
-    parser.add_argument("--json-report", help="Path output laporan JSON")
-    parser.add_argument("--csv-report", help="Path output laporan CSV")
-    return parser.parse_args()
-
-
-def resolve_project_path(value: str | Path) -> Path:
+def resolve_path(value: str | Path) -> Path:
     path = Path(value).expanduser()
+
     if not path.is_absolute():
         path = PROJECT_ROOT / path
+
     return path.resolve()
 
 
-def load_config(path: Path) -> dict[str, Any]:
-    if not path.exists():
-        return {}
-    with path.open("r", encoding="utf-8") as config_file:
-        return yaml.safe_load(config_file) or {}
+def load_config() -> dict:
+    if not CONFIG_PATH.exists():
+        raise FileNotFoundError(
+            f"Konfigurasi tidak ditemukan: {CONFIG_PATH}"
+        )
+
+    with CONFIG_PATH.open("r", encoding="utf-8") as file:
+        return yaml.safe_load(file) or {}
 
 
-def is_identifier_column(column: str) -> bool:
-    name = column.lower()
-    return (
-        name.startswith("id_")
-        or name in {"id", "id_anak", "id_balita", "kabupaten"}
-    )
+def load_dataset(config: dict) -> pd.DataFrame:
+    source = config.get("source", {})
+    input_value = source.get("input")
+    sheet_name = source.get("sheet_name", 0)
+
+    if not input_value:
+        raise ValueError("Path dataset belum dikonfigurasi.")
+
+    raw_dir = (PROJECT_ROOT / "data" / "raw").resolve()
+    input_path = resolve_path(input_value)
+
+    if not input_path.is_relative_to(raw_dir):
+        raise ValueError(
+            "Dataset hanya boleh dibaca dari folder data/raw."
+        )
+
+    if not input_path.exists():
+        raise FileNotFoundError(
+            f"Dataset tidak ditemukan: {input_path}"
+        )
+
+    if input_path.suffix.lower() == ".xlsx":
+        return pd.read_excel(
+            input_path,
+            sheet_name=sheet_name,
+            engine="openpyxl",
+        )
+
+    if input_path.suffix.lower() == ".csv":
+        return pd.read_csv(input_path)
+
+    raise ValueError("Format dataset tidak didukung.")
 
 
-def snake_case_columns(df: pd.DataFrame) -> pd.DataFrame:
-    renamed: dict[str, str] = {}
-    for column in df.columns:
-        name = re.sub(r"[^a-zA-Z0-9]+", "_", str(column).strip().lower())
-        name = re.sub(r"_+", "_", name).strip("_")
-        renamed[str(column)] = name
+def check_schema(df: pd.DataFrame) -> dict:
+    missing_columns = [
+        col for col in EXPECTED_COLUMNS
+        if col not in df.columns
+    ]
 
-    normalized = df.rename(columns=renamed).copy()
-    if "status_diare" not in normalized.columns:
-        for alias in (
-            "status_diare_akut",
-            "status_diare_balita",
-            "gejala_diare_14_hari_terakhir",
-            "diare",
-        ):
-            if alias in normalized.columns:
-                normalized = normalized.rename(columns={alias: "status_diare"})
-                break
-    if "id_anak" not in normalized.columns and "id_balita" not in normalized.columns:
-        for alias in ("id", "id_balita", "id_anak_balita"):
-            if alias in normalized.columns:
-                normalized = normalized.rename(columns={alias: "id_anak"})
-                break
-    if "id_anak" not in normalized.columns:
-        for column in normalized.columns:
-            if str(column).startswith("id_anak"):
-                normalized = normalized.rename(columns={column: "id_anak"})
-                break
-    return normalized
+    extra_columns = [
+        col for col in df.columns
+        if col not in EXPECTED_COLUMNS
+    ]
 
-
-def completeness(df: pd.DataFrame) -> dict[str, dict[str, int | float]]:
     return {
-        str(column): {
-            "missing": int(df[column].isna().sum()),
-            "persen": round(float(df[column].isna().mean() * 100), 2),
+        "kolom_wajib": len(EXPECTED_COLUMNS),
+        "kolom_aktual": len(df.columns),
+        "kolom_hilang": missing_columns,
+        "kolom_tambahan": extra_columns,
+        "sesuai": not missing_columns and not extra_columns,
+    }
+
+
+def check_completeness(df: pd.DataFrame) -> dict:
+    result = {}
+
+    for column in df.columns:
+        missing = int(df[column].isna().sum())
+        total = len(df)
+
+        result[column] = {
+            "jumlah_kosong": missing,
+            "jumlah_terisi": total - missing,
+            "persentase_kosong": round(
+                missing / total * 100, 2
+            ) if total else 0,
+            "persentase_terisi": round(
+                (total - missing) / total * 100, 2
+            ) if total else 0,
         }
-        for column in df.columns
-    }
 
-
-def uniqueness(df: pd.DataFrame) -> dict[str, int]:
-    result = {
-        "duplikat_penuh": int(df.duplicated(keep="first").sum()),
-    }
-    if "id_anak" in df.columns:
-        result["duplikat_id_anak"] = int(
-            (df["id_anak"].notna() & df["id_anak"].duplicated(keep="first")).sum()
-        )
-    elif "id_balita" in df.columns:
-        result["duplikat_id_anak"] = int(
-            (df["id_balita"].notna() & df["id_balita"].duplicated(keep="first")).sum()
-        )
-    else:
-        result["duplikat_id_anak"] = 0
     return result
 
 
-def numeric_columns(df: pd.DataFrame) -> list[str]:
-    return [
-        str(column)
-        for column in df.select_dtypes(include="number").columns
-        if not is_identifier_column(str(column))
-    ]
-
-
-def validity(df: pd.DataFrame) -> dict[str, list[dict[str, Any]]]:
-    findings: list[dict[str, Any]] = []
-
-    for column in df.columns:
-        series = df[column]
-        if column in numeric_columns(df):
-            negative = int((series.dropna() < 0).sum())
-            if negative:
-                findings.append(
-                    {
-                        "jenis": "nilai_negatif",
-                        "kolom": str(column),
-                        "jumlah": negative,
-                        "keterangan": "Nilai numerik harus tidak negatif",
-                    }
-                )
-
-        name = str(column).lower()
-        if name in {"berat_badan", "berat_badan_kg"}:
-            zero_or_negative = int((series.dropna() <= 0).sum())
-            if zero_or_negative:
-                findings.append(
-                    {
-                        "jenis": "nilai_tidak_valid",
-                        "kolom": str(column),
-                        "jumlah": zero_or_negative,
-                        "keterangan": "Berat badan harus lebih besar dari 0",
-                    }
-                )
-        if name in {"tinggi_badan", "panjang_tinggi_badan_cm"}:
-            zero_or_negative = int((series.dropna() <= 0).sum())
-            if zero_or_negative:
-                findings.append(
-                    {
-                        "jenis": "nilai_tidak_valid",
-                        "kolom": str(column),
-                        "jumlah": zero_or_negative,
-                        "keterangan": "Tinggi/panjang badan harus lebih besar dari 0",
-                    }
-                )
-
-        expected_dtype = "numeric" if column in numeric_columns(df) else "text/date"
-        unusual_type = False
-        if pd.api.types.is_numeric_dtype(series):
-            unusual_type = False
-        elif series.dropna().map(lambda value: isinstance(value, (dict, list))).any():
-            unusual_type = True
-        if unusual_type:
-            findings.append(
-                {
-                    "jenis": "tipe_data",
-                    "kolom": str(column),
-                    "jumlah": int(series.dropna().map(lambda value: isinstance(value, (dict, list))).sum()),
-                    "keterangan": f"Tipe tidak sesuai untuk kolom bertipe {expected_dtype}",
-                }
-            )
-
-    for column in numeric_columns(df):
-        series = df[column]
-        if series.dtype == object:
-            findings.append(
-                {
-                    "jenis": "tipe_data",
-                    "kolom": column,
-                    "jumlah": int(series.notna().sum()),
-                    "keterangan": "Kolom numerik tersimpan sebagai tipe lain",
-                }
-            )
-
-    return {"temuan": findings}
-
-
-def consistency(df: pd.DataFrame) -> dict[str, list[dict[str, Any]]]:
-    findings: list[dict[str, Any]] = []
-
-    if "status_diare" in df.columns:
-        invalid = df["status_diare"].dropna()
-        invalid = invalid[~invalid.isin([0, 1])]
-        if len(invalid):
-            findings.append(
-                {
-                    "jenis": "nilai_target_tidak_valid",
-                    "kolom": "status_diare",
-                    "jumlah": int(len(invalid)),
-                    "nilai": sorted({str(value) for value in invalid.unique()}, key=str),
-                    "keterangan": "status_diare hanya boleh bernilai 0 atau 1",
-                }
-            )
-
-    domains: dict[str, set[str]] = {
-        "jenis_kelamin": {"L", "P", "Laki-laki", "Perempuan"},
-        "status_kehamilan_saat_pemeriksaan_hb": {
-            "Hamil",
-            "Tidak hamil",
-            "Tidak Hamil",
-        },
-        "masih_mendapat_asi": {"Ya", "Tidak"},
-        "air_minum_dimasak": {"Ya", "Tidak"},
-        "cuci_tangan_pakai_sabun": {"Ya", "Tidak"},
+def check_uniqueness(df: pd.DataFrame) -> dict:
+    return {
+        "duplikat_baris": int(df.duplicated().sum()),
+        "id_kosong": int(df["ID Anak"].isna().sum()),
+        "id_duplikat": int(
+            df.loc[df["ID Anak"].notna(), "ID Anak"]
+            .duplicated()
+            .sum()
+        ),
+        "id_unik": int(df["ID Anak"].nunique()),
     }
 
-    for column in df.select_dtypes(include=["object", "string"]).columns:
-        series = df[column].dropna()
-        if series.empty:
-            continue
 
-        normalized = series.astype(str).str.strip()
-        whitespace_count = int(
-            series.astype(str).map(lambda value: value != value.strip()).sum()
+def check_numeric_validity(df: pd.DataFrame) -> dict:
+    findings = {}
+
+    for column in NUMERIC_COLUMNS:
+        values = pd.to_numeric(df[column], errors="coerce")
+
+        non_numeric = int(
+            (df[column].notna() & values.isna()).sum()
         )
-        if whitespace_count:
-            findings.append(
-                {
-                    "jenis": "format_kategori",
-                    "kolom": str(column),
-                    "jumlah": whitespace_count,
-                    "keterangan": "Nilai kategori memiliki spasi berlebih",
-                }
-            )
 
-        variants = (
-            normalized.str.casefold()
-            .to_frame(name="_normalized")
-            .assign(nilai=normalized)
-            .groupby("_normalized")["nilai"]
-            .agg(lambda values: sorted(set(values.astype(str)), key=str))
-        )
-        conflicting = [values for values in variants if len(values) > 1]
-        if conflicting:
-            findings.append(
-                {
-                    "jenis": "variasi_huruf_kategori",
-                    "kolom": str(column),
-                    "jumlah": int(len(conflicting)),
-                    "nilai": conflicting,
-                    "keterangan": "Nilai kategori berbeda hanya karena kapitalisasi",
-                }
-            )
+        negative = int((values.dropna() < 0).sum())
 
-        if str(column) in domains:
-            allowed = domains[str(column)]
-            allowed_folded = {value.casefold() for value in allowed}
-            invalid = normalized[
-                ~normalized.str.casefold().isin(allowed_folded)
-            ]
-            if len(invalid):
-                findings.append(
-                    {
-                        "jenis": "kategori_tidak_sesuai_domain",
-                        "kolom": str(column),
-                        "jumlah": int(len(invalid)),
-                        "nilai": sorted({str(value) for value in invalid.unique()}, key=str),
-                        "keterangan": f"Nilai di luar domain: {sorted(allowed, key=str)}",
-                    }
-                )
-
-    return {"temuan": findings}
-
-
-def outliers(df: pd.DataFrame) -> dict[str, dict[str, int | float]]:
-    result: dict[str, dict[str, int | float]] = {}
-    for column in numeric_columns(df):
-        series = df[column].dropna()
-        if series.empty:
-            continue
-        q1 = float(series.quantile(0.25))
-        q3 = float(series.quantile(0.75))
-        iqr = q3 - q1
-        lower = q1 - 1.5 * iqr
-        upper = q3 + 1.5 * iqr
-        count = int(((series < lower) | (series > upper)).sum())
-        result[column] = {
-            "batas_bawah": round(lower, 4),
-            "batas_atas": round(upper, 4),
-            "jumlah_outlier": count,
+        findings[column] = {
+            "nilai_non_numerik": non_numeric,
+            "nilai_negatif": negative,
+            "minimum": (
+                float(values.min())
+                if values.notna().any() else None
+            ),
+            "maksimum": (
+                float(values.max())
+                if values.notna().any() else None
+            ),
         }
-    return {"kolom_numerik": result}
 
+    for column in [
+        "BB (kg)",
+        "Panjang/Tinggi Badan (cm)",
+    ]:
+        values = pd.to_numeric(df[column], errors="coerce")
 
-def target_distribution(df: pd.DataFrame) -> dict[str, int | float]:
-    if "status_diare" not in df.columns:
-        return {"Diare": 0, "Tidak Diare": 0, "rasio_imbalance": 0.0}
-
-    target = df["status_diare"].copy()
-    if target.dtype == object or isinstance(target.dtype, pd.StringDtype):
-        normalized = target.astype("string").str.strip().str.casefold()
-        target = normalized.map(
-            lambda value: 1 if value in {"1", "diare", "ya", "ya diare"} else (
-                0 if value in {"0", "tidak diare", "tidak", "non diare"} else pd.NA
-            )
+        findings[column]["nilai_nol_atau_negatif"] = int(
+            (values.dropna() <= 0).sum()
         )
-    target = pd.to_numeric(target, errors="coerce")
-    tidak_diare = int((target == 0).sum())
-    diare = int((target == 1).sum())
-    majority = max(diare, tidak_diare)
-    minority = min(diare, tidak_diare)
-    ratio = round(minority / majority, 4) if majority else 0.0
+
+    return findings
+
+
+def check_categories(df: pd.DataFrame) -> dict:
+    findings = {}
+
+    for column, allowed_values in CATEGORY_DOMAINS.items():
+        values = df[column].dropna().astype(str).str.strip()
+
+        invalid = values[
+            ~values.isin(allowed_values)
+        ]
+
+        findings[column] = {
+            "nilai_tidak_valid": int(len(invalid)),
+            "daftar_nilai_tidak_valid": sorted(
+                invalid.unique().tolist()
+            ),
+            "nilai_unik": sorted(values.unique().tolist()),
+        }
+
+    return findings
+
+
+def check_month_format(df: pd.DataFrame) -> dict:
+    column = "Bulan pengukuran terakhir"
+    invalid = []
+
+    for value in df[column].dropna().astype(str).str.strip():
+        parts = value.split()
+
+        valid = False
+
+        if len(parts) == 1:
+            valid = parts[0].casefold() in MONTHS
+
+        elif len(parts) == 2:
+            month, year = parts
+
+            valid = (
+                month.casefold() in MONTHS
+                and year.isdigit()
+                and len(year) == 4
+            )
+
+        if not valid:
+            invalid.append(value)
+
+    return {
+        "jumlah_tidak_valid": len(invalid),
+        "nilai_tidak_valid": sorted(set(invalid)),
+    }
+
+
+def check_completeness_by_prefix(df: pd.DataFrame) -> dict:
+    temp = df.copy()
+
+    temp["prefix_id"] = (
+        temp["ID Anak"]
+        .astype("string")
+        .str.extract(r"^([A-Za-z]+)", expand=False)
+    )
+
+    temp["jumlah_kolom_terisi"] = (
+        df[EXPECTED_COLUMNS].notna().sum(axis=1)
+    )
+
+    result = {}
+
+    for prefix, group in temp.groupby(
+        "prefix_id", dropna=False
+    ):
+        key = str(prefix) if pd.notna(prefix) else "UNKNOWN"
+
+        result[key] = {
+            "jumlah_observasi": int(len(group)),
+            "rata_rata_kolom_terisi": round(
+                float(group["jumlah_kolom_terisi"].mean()), 2
+            ),
+            "jumlah_data_lengkap": int(
+                (group["jumlah_kolom_terisi"] == len(EXPECTED_COLUMNS)).sum()
+            ),
+        }
+
+    return result
+
+
+def check_target_distribution(df: pd.DataFrame) -> dict:
+    counts = (
+        df["Status Diare"]
+        .value_counts(dropna=False)
+    )
+
+    diare = int(counts.get("Diare", 0))
+    tidak_diare = int(counts.get("Tidak Diare", 0))
+
+    total = diare + tidak_diare
+
     return {
         "Diare": diare,
         "Tidak Diare": tidak_diare,
-        "rasio_imbalance": ratio,
+        "total": total,
+        "persentase_diare": round(
+            diare / total * 100, 2
+        ) if total else 0,
+        "persentase_tidak_diare": round(
+            tidak_diare / total * 100, 2
+        ) if total else 0,
     }
 
 
-def build_summary_csv(
-    completeness_report: dict[str, dict[str, int | float]],
-    uniqueness_report: dict[str, int],
-    validity_report: dict[str, list[dict[str, Any]]],
-    consistency_report: dict[str, list[dict[str, Any]]],
-    outlier_report: dict[str, dict[str, dict[str, int | float]]],
-    target_report: dict[str, int | float],
-) -> pd.DataFrame:
-    rows: list[dict[str, Any]] = []
+def build_report(df: pd.DataFrame) -> dict:
+    return {
+        "tanggal_run": datetime.now().astimezone().isoformat(
+            timespec="seconds"
+        ),
+        "nama_dataset": "dataset_diare_balita.xlsx",
+        "jumlah_baris": int(len(df)),
+        "jumlah_kolom": int(len(df.columns)),
+        "schema": check_schema(df),
+        "completeness": check_completeness(df),
+        "uniqueness": check_uniqueness(df),
+        "validitas_numerik": check_numeric_validity(df),
+        "validitas_kategori": check_categories(df),
+        "validitas_bulan": check_month_format(df),
+        "kelengkapan_berdasarkan_prefix": (
+            check_completeness_by_prefix(df)
+        ),
+        "distribusi_status_diare": (
+            check_target_distribution(df)
+        ),
+    }
 
-    for column, values in completeness_report.items():
-        rows.append(
-            {
-                "kategori": "completeness",
-                "kolom": column,
-                "metrik": "missing",
-                "nilai": values["missing"],
-            }
-        )
-        rows.append(
-            {
-                "kategori": "completeness",
-                "kolom": column,
-                "metrik": "persen",
-                "nilai": values["persen"],
-            }
-        )
 
-    for metric, value in uniqueness_report.items():
-        rows.append(
-            {"kategori": "uniqueness", "kolom": "-", "metrik": metric, "nilai": value}
-        )
+def build_summary_csv(report: dict) -> pd.DataFrame:
+    rows = []
 
-    for report_name, report in (
-        ("validity", validity_report),
-        ("consistency", consistency_report),
-    ):
-        for finding in report["temuan"]:
-            detail = dict(finding)
-            detail.pop("jenis", None)
-            detail.pop("kolom", None)
-            rows.append(
-                {
-                    "kategori": report_name,
-                    "kolom": finding.get("kolom", "-"),
-                    "metrik": finding["jenis"],
-                    "nilai": json.dumps(detail, ensure_ascii=False),
-                }
-            )
+    for column, values in report["completeness"].items():
+        rows.append({
+            "kategori": "completeness",
+            "kolom": column,
+            "metrik": "jumlah_kosong",
+            "nilai": values["jumlah_kosong"],
+        })
 
-    for column, values in outlier_report["kolom_numerik"].items():
-        rows.append(
-            {
-                "kategori": "outlier",
-                "kolom": column,
-                "metrik": "batas_bawah",
-                "nilai": values["batas_bawah"],
-            }
-        )
-        rows.append(
-            {
-                "kategori": "outlier",
-                "kolom": column,
-                "metrik": "batas_atas",
-                "nilai": values["batas_atas"],
-            }
-        )
-        rows.append(
-            {
-                "kategori": "outlier",
-                "kolom": column,
-                "metrik": "jumlah_outlier",
-                "nilai": values["jumlah_outlier"],
-            }
-        )
+        rows.append({
+            "kategori": "completeness",
+            "kolom": column,
+            "metrik": "persentase_kosong",
+            "nilai": values["persentase_kosong"],
+        })
 
-    for metric, value in target_report.items():
-        rows.append(
-            {
-                "kategori": "distribusi_target",
-                "kolom": "-",
+    for metric, value in report["uniqueness"].items():
+        rows.append({
+            "kategori": "uniqueness",
+            "kolom": "-",
+            "metrik": metric,
+            "nilai": value,
+        })
+
+    for column, values in report["validitas_numerik"].items():
+        for metric, value in values.items():
+            rows.append({
+                "kategori": "validitas_numerik",
+                "kolom": column,
                 "metrik": metric,
                 "nilai": value,
-            }
-        )
+            })
 
-    return pd.DataFrame(rows, columns=["kategori", "kolom", "metrik", "nilai"])
+    for column, values in report["validitas_kategori"].items():
+        rows.append({
+            "kategori": "validitas_kategori",
+            "kolom": column,
+            "metrik": "nilai_tidak_valid",
+            "nilai": values["nilai_tidak_valid"],
+        })
+
+    for prefix, values in report[
+        "kelengkapan_berdasarkan_prefix"
+    ].items():
+        for metric, value in values.items():
+            rows.append({
+                "kategori": "kelengkapan_prefix",
+                "kolom": prefix,
+                "metrik": metric,
+                "nilai": value,
+            })
+
+    return pd.DataFrame(rows)
 
 
 def main() -> int:
-    args = parse_args()
-    config_path = resolve_project_path(args.config)
-    config = load_config(config_path)
-
-    input_value = args.input or config.get("input")
-    json_value = args.json_report or config.get("json_report")
-    csv_value = args.csv_report or config.get("csv_report")
-
-    if not input_value:
-        print("Input data belum dikonfigurasi.")
-        return 2
-
-    input_path = resolve_project_path(input_value)
-    json_path = resolve_project_path(
-        json_value or "etl/reports/laporan_kualitas.json"
-    )
-    csv_path = resolve_project_path(
-        csv_value or "etl/reports/laporan_kualitas.csv"
-    )
-
-    if not input_path.exists():
-        print(f"File input tidak ditemukan: {input_path}")
-        return 2
-
     try:
-        if input_path.suffix.lower() in {".csv", ".txt"}:
-            df = pd.read_csv(input_path)
-        elif input_path.suffix.lower() in {".xlsx", ".xls"}:
-            df = pd.read_excel(input_path)
-        else:
-            print(f"Format file tidak didukung: {input_path.suffix}")
-            return 2
-    except Exception as exc:
-        print(f"Gagal membaca file Excel: {exc}")
-        return 2
+        config = load_config()
+        df = load_dataset(config)
 
-    df = snake_case_columns(df)
+        report = build_report(df)
 
-    completeness_report = completeness(df)
-    uniqueness_report = uniqueness(df)
-    validity_report = validity(df)
-    consistency_report = consistency(df)
-    outlier_report = outliers(df)
-    target_report = target_distribution(df)
+        reports_config = config.get("reports", {})
 
-    report: dict[str, Any] = {
-        "tanggal_run": datetime.now().astimezone().isoformat(timespec="seconds"),
-        "jumlah_baris": int(len(df)),
-        "jumlah_kolom": int(len(df.columns)),
-        "completeness": completeness_report,
-        "uniqueness": uniqueness_report,
-        "validity": validity_report,
-        "consistency": consistency_report,
-        "outlier": outlier_report,
-        "distribusi_target": target_report,
-    }
+        json_path = resolve_path(
+            reports_config.get(
+                "json", "etl/reports/laporan_kualitas.json"
+            )
+        )
 
-    json_path.parent.mkdir(parents=True, exist_ok=True)
-    csv_path.parent.mkdir(parents=True, exist_ok=True)
-    with json_path.open("w", encoding="utf-8") as json_file:
-        json.dump(report, json_file, ensure_ascii=False, indent=2)
+        csv_path = resolve_path(
+            reports_config.get(
+                "csv", "etl/reports/laporan_kualitas.csv"
+            )
+        )
 
-    summary_csv = build_summary_csv(
-        completeness_report,
-        uniqueness_report,
-        validity_report,
-        consistency_report,
-        outlier_report,
-        target_report,
-    )
-    summary_csv.to_csv(csv_path, index=False, encoding="utf-8")
+        json_path.parent.mkdir(parents=True, exist_ok=True)
+        csv_path.parent.mkdir(parents=True, exist_ok=True)
 
-    print("Ringkasan laporan kualitas data")
-    print(f"Jumlah baris: {report['jumlah_baris']}")
-    print(f"Jumlah kolom: {report['jumlah_kolom']}")
-    print(f"Duplikat penuh: {uniqueness_report['duplikat_penuh']}")
-    print(f"Duplikat id_anak: {uniqueness_report['duplikat_id_anak']}")
-    print(f"Outlier numerik: {len(outlier_report['kolom_numerik'])} kolom diperiksa")
-    print(
-        "Distribusi target: "
-        f"Diare={target_report['Diare']}, "
-        f"Tidak Diare={target_report['Tidak Diare']}, "
-        f"rasio_imbalance={target_report['rasio_imbalance']}"
-    )
-    print(f"Laporan JSON: {json_path}")
-    print(f"Laporan CSV: {csv_path}")
-    return 0
+        with json_path.open("w", encoding="utf-8") as file:
+            json.dump(
+                report,
+                file,
+                ensure_ascii=False,
+                indent=2,
+            )
+
+        summary = build_summary_csv(report)
+        summary.to_csv(
+            csv_path,
+            index=False,
+            encoding="utf-8-sig",
+        )
+
+        print("=" * 60)
+        print("VALIDASI KUALITAS DATA SELESAI")
+        print("=" * 60)
+        print(f"Jumlah baris       : {report['jumlah_baris']}")
+        print(f"Jumlah kolom       : {report['jumlah_kolom']}")
+        print(
+            f"Duplikat baris     : "
+            f"{report['uniqueness']['duplikat_baris']}"
+        )
+        print(
+            f"ID duplikat        : "
+            f"{report['uniqueness']['id_duplikat']}"
+        )
+        print(
+            f"Kolom sesuai       : "
+            f"{report['schema']['sesuai']}"
+        )
+        print(
+            f"Status Diare       : "
+            f"{report['distribusi_status_diare']['Diare']}"
+        )
+        print(
+            f"Status Tidak Diare : "
+            f"{report['distribusi_status_diare']['Tidak Diare']}"
+        )
+        print(f"Laporan JSON       : {json_path}")
+        print(f"Laporan CSV        : {csv_path}")
+        print("=" * 60)
+
+        # Validasi gagal jika struktur atau identitas utama bermasalah.
+        if not report["schema"]["sesuai"]:
+            return 1
+
+        if (
+            report["uniqueness"]["id_kosong"] > 0
+            or report["uniqueness"]["id_duplikat"] > 0
+        ):
+            return 1
+
+        if report["distribusi_status_diare"]["total"] != len(df):
+            return 1
+
+        return 0
+
+    except Exception as error:
+        print(f"VALIDASI GAGAL: {error}")
+        return 1
 
 
 if __name__ == "__main__":
